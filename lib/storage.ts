@@ -1,10 +1,5 @@
 import { Lead } from './types';
 
-/**
- * In-memory lead storage
- * Trade-off: Simple and fast for demo purposes, but data is lost on server restart
- * Can be upgraded to SQLite/Prisma if time permits
- */
 class LeadStore {
     private leads: Lead[] = [];
 
