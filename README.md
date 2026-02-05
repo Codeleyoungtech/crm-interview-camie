@@ -35,7 +35,7 @@ This ensures no lead is ever lost due to third-party API issues and still graded
 
 **Decision**: Strong TypeScript interfaces shared between frontend and backend.
 
-## 🧠 Lead Scoring Logic
+## Lead Scoring Logic
 
 The scoring algorithm assigns points based on lead attributes:
 
@@ -67,7 +67,7 @@ The scoring algorithm assigns points based on lead attributes:
    - Missing 1 field: -5
    - **Total: 5** Unqualified
 
-## 🔌 AbstractAPI Company Enrichment Integration
+## AbstractAPI Company Enrichment Integration
 
 ### How It Works
 
